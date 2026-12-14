@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <form method="post">
+        <fieldset>
+            <legend>Student Registration</legend>
+
+            <center>
+                <h1>Student Registration</h1>
+                <h5>Please fill in your details to register.</h5>
+            </center>
+
+            <h2>1. Personal Details</h2>
+
+            <label for="name">Full Name</label>
+            <br><br>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your full name" size="100" required>
+                   <br><br>
+
+            <label for="mail">Email Address</label>
+             <br><br>
+            <input type="email" id="mail" name="email"
+                   placeholder="example@gmail.com" size="100" required>
+                    <br><br>
+
+            <label for="pass">Password</label>
+             <br><br>
+            <input type="password" id="pass" name="password"
+                   placeholder="Enter Password" size="100" required>
+                    <br><br>
+
+            <label for="num">Phone Number</label>
+             <br><br>
+            <input type="tel" id="num" name="phone"
+                   placeholder="Enter 10-digit mobile number"
+                   pattern="[0-9]{10}" size="100" required>
+                    <br><br>
+
+            <label for="dob">Date of Birth</label>
+            <br><br>
+            
+            <input type="date" size="100" id="dob" name="dob" required>
+            <br><br>
+
+            <h2>2. Additional Details</h2>
+
+            <label for="gender">Gender</label>
+            <br><br>
+            <select id="gender" name="gender" required>
+                <option value="">Select Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Others</option>
+            </select>
+            <br><br>
+
+            <label for="course">Course</label>
+            <br><br>
+            <select id="course" name="course"  required>
+                <option value="">Select Course</option>
+                <option value="java">Java</option>
+                <option value="python">Python</option>
+                <option value="sql">SQL</option>
+            </select>
+            <br><br>
+            <label for="qualifi">Qualification</label>
+            <br><br>
+            <input type="radio" id="btech" name="Qualification" value="B.Tech">
+            <label for="btech">B.Tech</label>
+            <br>
+             <input type="radio" id="mtech" name="Qualification" value="M.Tech">
+              <label for="mtech">M.Tech</label>
+              <br><br>
+
+
+            <label for="address">Address</label>
+            <br><br>
+            <textarea id="address" name="address"
+                      placeholder="Enter Your Address" size="100"></textarea>
+                      <br><br>
+            <input type="checkbox" name="checkbox" id="checkbox">
+            <label for="checkbox">i Acknowledge all the information about me is true</label>
+            <br><br>
+
+            <button type="submit">Register</button>
+
+        </fieldset>
+    </form>
+
+</body>
+</html>
