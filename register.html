@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact page</title>
+</head>
+<center>
+<header>
+    <h1>Student Registration</h1>
+    <h4>Join our learning community!</h4>
+</header>
+
+    <nav>
+        <a href="./home.html">Home</a>
+        <a href="./courses.html">Courses</a>
+        <a href="./register.html">Register</a>
+        <br><br>
+    </nav>
+    </center>
+    <form>
+        <section>
+        <label for="name">Full name</label>
+        <br>
+        <input type="text" id="name" name="name" placeholder="Enter your Name" required>
+        <br><br>
+        <label for="mail">Email</label>
+        <br>
+        <input type="email" id="mail" name="mail" placeholder="Enter your mail" requried>
+        <br><br>
+        <label for="pass">Password</label>
+        <br>
+        <input type="password" id="pass" name="password" placeholder="Enter Password" required>
+        <br><br>
+        <label for="num">Number</label>
+        <br>
+        <input type="tel" id="num" name="number" placeholder="Enter your Mobile Number" required>
+        <br><br>
+        <label for="dob">Date Of Birth</label>
+        <br>
+        <input type="date" id="dob" name="dob" placeholder="DD-MM-YYYY" required>
+        <br><br>
+        <label for="age">Age</label>
+        <br>
+        <input type="num" id="age" placeholder="Enter YOur Age" name="age" required>
+        <br><br>
+        </section>
+        <section>
+            <label for="gender">Gender</label>
+            <br>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <br>
+            <input type="radio" id="female" name="gender" value="male">
+            <label for="male">Female</label>
+            <br>
+            <input type="radio" id="other" name="gender" value="male">
+            <label for="male">Other</label>
+        </section>
+        <br>
+        <section>
+            <label for="course">Select Course</label>
+            <br>
+            <select name="course" id="course">
+                <option value="">Select Course</option>
+                <option value="python">python</option>
+                <option value="HTML">HTML</option>
+                <option value="SQL">SQL</option>
+                <option value="java">java</option>
+            </select>
+
+        </section>
+        <br>
+        <section>
+            <label for="addskills">Additional Skills</label>
+            <br>
+            <input type="checkbox" id="html" name="addskills" value="html">
+            <label for="html">HTML</label>
+            <br>
+            <input type="checkbox" id="css" name="addskills" value="css">
+            <label for="css">css</label>
+            <br>
+            <input type="checkbox" id="js" name="addskills" value="js">
+            <label for="js">JavaScript</label>
+            <br>
+            <input type="checkbox" id="python" name="addskills" value="python">
+            <label for="python">Python</label>
+            <br>
+            <input type="checkbox" id="sql" name="addskills" value="sql">
+            <label for="sql">SQL</label>
+        </section>
+        <br>
+        <section>
+        <label for="address">Address</label>
+        <br>
+        <textarea name="comments"
+          placeholder="Add any comments"
+          rows="4"
+          cols="40"></textarea>
+          <br><br>
+        <label for="file">Upload resume</label>
+        <br>
+        <input type="file" placeholder="upload resume" name="file" value="file">
+        <br><br>
+        <label for="comments">Additional Comments</label>
+        <br>
+        <input type="text" placeholder="add any comments" name="comments">
+        <br><br>
+        </section>
+        <section>
+            <input type="checkbox" id="agree" required>
+
+            <label for="agree">I agree All Terms and Conditions</label>
+            <br>
+            <br>
+            <button type="submit">SUBMIT</button>
+            <button type="reset">RESET</button>
+        </section>
+
+    </form>
+    <footer>
+        <p>&copy;2026 | Student Learning Portal</p>
+    </footer>
+
+</body>
+</html>
