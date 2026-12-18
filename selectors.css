@@ -1,0 +1,32 @@
+h3{
+    color: blue;
+}
+.csel{
+    color: chocolate;
+}
+#h3{
+    background-color: black;
+    color: aliceblue;
+}
+#p1{
+    color: brown;
+}
+#p2{
+    color:brown;
+}
+input[type="text"]{
+    border: 2px solid red;
+}
+button[type="submit"]{
+    background-color: black;
+    color: white;
+}
+div p{
+    color: blueviolet;
+}
+div > p{
+    color: red;
+}
+h5,h6{
+    color: cadetblue;
+}
