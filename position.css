@@ -1,0 +1,156 @@
+
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Header */
+header {
+    background-color: navy;
+    color: white;
+}
+
+/* Sticky Navbar */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: navy;
+    padding: 20px;
+}
+
+#heading {
+    display: inline-block;
+    margin-right: 650px;
+}
+
+nav a {
+    display: inline-block;
+    margin-left: 25px;
+    color: white;
+    text-decoration: none;
+}
+
+/* Header Content */
+#subhead {
+    margin: 15px 10px;
+}
+
+#h4 {
+    margin: 10px;
+    margin-bottom: 20px;
+    color: rgba(255,255,255,0.7);
+}
+
+#btn {
+    background-color: royalblue;
+    color: white;
+    padding: 12px 20px;
+    margin: 10px;
+    margin-bottom: 20px;
+    border: none;
+}
+
+/* Main */
+main {
+    background-color: #f1f5f9;
+    padding: 20px;
+    min-height: 900px;
+}
+
+#h2 {
+    margin: 10px;
+    margin-bottom: 20px;
+}
+
+/* Course Cards */
+.cards {
+    display: inline-block;
+    background-color: rgba(255,192,203,0.5);
+    width: 300px;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+#html, #css {
+    color: blue;
+    margin-bottom: 10px;
+}
+
+.web {
+    margin-bottom: 8px;
+    color: #444;
+}
+
+.cards p {
+    color: #555;
+}
+
+/* Notification */
+#notify {
+    background-color: beige;
+    padding: 20px;
+    margin: 20px 10px;
+    position: relative;
+}
+
+#notification {
+    margin-bottom: 14px;
+}
+
+#new-btn {
+    margin: 10px;
+    padding: 8px 15px;
+    background-color: pink;
+    color: darkmagenta;
+    border: none;
+    border-radius: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: navy;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+#foothead {
+    padding-top: 20px;
+}
+
+#foot {
+    position: relative;
+    background-color: white;
+    color: black;
+    width: 350px;
+    padding: 30px;
+    margin: 20px auto;
+    border-radius: 10px;
+    text-align: center;
+    z-index: 100;
+}
+
+#welcome {
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+#thanks {
+    margin-bottom: 15px;
+}
+
+#foot-btn {
+    background-color: royalblue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+
+#copy {
+    margin-top: 20px;
+}
